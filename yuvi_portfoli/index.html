@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <div id="header">
+        <div class="container">
+            <nav>
+                <img src="images/logo1bg.png" class="logo">
+                <ul>
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <!-- <li><a href="#">Education</a></li> -->
+                    <li><a href="#portfolio">Projects</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+            <div class="header-text">
+                <p>Computer Science Undergraduate Student</p>
+                <h1>Hi, I'm <span>Yuvaraj Gowda DK</span> from Bengaluru, Karnataka</h1>
+            </div>
+        </div>
+    </div>
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+                <div class="about_col1">
+                    <img src="images/user1.jpg">
+                </div>
+                <div class="about_col2">
+                    <h1 class="sub_title">About Me</h1>
+                    <p>Enthusiastic and motivated Computer Science undergraduate with a foundational understanding of coding, programming, and web development. Strong aptitude for teamwork and a creative approach to problem-solving. Eager to leverage programming skills and collaborative mindset to contribute effectively in a programming role. Committed to continuous improvement and excited about gaining hands-on experience in a dynamic and innovative environment. </p>
+                    
+                    <div class="tab_titles">
+                        <p class="tab_links active_link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab_links" onclick="opentab('education')">Education</p>
+                        <p class="tab_links" onclick="opentab('experience')">Experience</p>
+                    </div>
+                    <div class="tab_contents active_tab" id="skills">
+                        <ul>
+                            <li>Basics of C, C++, Java, Python</li>
+                            <li>HTML and CSS</li>
+                            <li>MongoDB atlas and MySQL</li>
+                            <li>Adaptable, Creative, Quick to Learn, Team Player, Good Leader</li>
+                        </ul>
+                    </div>
+                    <div class="tab_contents" id="education">
+                        <ul>
+                            <li><span>2022 - 2026</span><br>BE in CSE from Don Bosco Institute of Technology(VTU) with current CGPA of 9.34</li>
+                            <li><span>2021 - 2022</span><br>PUC from Om Sai PU College with 95.33%</li>                            
+                            <li><span>2019 - 2020</span><br>SSLC from Cordial High School with 95.66%</li>
+                        </ul>
+                    </div>
+                    <div class="tab_contents" id="experience">
+                        <ul>
+                            <li><span>2024 - 2025</span><br>IoT Trainee at Samsung Innovation Campus</li>
+                            <li><span>2025</span><br>Foundation Course on Green Skills and Artificial Intelligence under the Skills4Future</li>                            
+                            <li><span>2023</span><br>Coding & Programming using Python Course at Samsung Innovation Campus</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    
+    <div id="portfolio">
+        <div class="container">
+            <h1 class="sub_title">My Works</h1>
+            <div class="work_list">
+                <div class="work">
+                    <img src="images/work1.jpeg">
+                    <div class="layer">
+                        <h3>Theater Management System</h3>
+                        <p>This project is a Python-based application designed to manage theater information efficiently. It takes user inputs such as theater names and show timings and stores them securely in a SQL database. Theater owners can update show details dynamically through the interface.</p>
+                        <a href="https://github.com/Yuvaraj1128/Theater-Management-System"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work2.jpg">
+                    <div class="layer">
+                        <h3>Doctor Appointment System</h3>
+                        <p>This project is a Doctor Appointment System that helps patients book, reschedule, or cancel appointments online. It makes the process easier and faster for both patients and doctors. The system includes login features for patients, doctors, and admins.</p>
+                        <a href="#"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+                <div class="work">
+                    <img src="images/work3.jpg">
+                    <div class="layer">
+                        <h3>IoT based Underground Water Monitoring System</h3>
+                        <p>This project wass an ESP32-based underground water monitoring and control system. It uses a flow sensor to track real-time water usage and controls a pump based on set water limits. A web interface lets users see water flow, total usage, and pump status live. The pump turns on automatically each day and stops when the limit is reached.</p>
+                        <a href="https://github.com/Yuvaraj1128/IoT-based-Underground-Water-Monitoring-system-using-Arduino"><i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
+            </div>
+            <!-- <a href="#" class="btn">See more</a> -->
+        </div>
+    </div>
+
+    <div id="contact">
+        <div class="container">
+            <div class="row">
+                <div class="contact_left">
+                    <h1 class="sub_title">Contact Me</h1>
+                    <p><i class="fa-solid fa-message"></i>yuvarajgowda338@gmail.com</p>
+                    <p><i class="fa-solid fa-phone"></i>8431018310</p>
+                    <div class="social_icons">
+                        <a href="https://www.linkedin.com/in/yuvaraj-gowda-917949264/"><i class="fa-brands fa-linkedin"></i></a>
+                        <a href="https://github.com/Yuvaraj1128"><i class="fa-brands fa-github"></i></a>
+                    </div>
+                    <a href="images/yuvi_resumeup.pdf" download class="btn btn2">Download Resume</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        var tablinks = document.getElementsByClassName("tab_links");
+        var tabcontents = document.getElementsByClassName("tab_contents");
+        
+        function opentab(tabname){
+            for(tablink of tablinks){
+                tablink.classList.remove("active_link");
+            }
+            for(tabcontent of tabcontents){
+                tabcontent.classList.remove("active_tab");
+            }
+            event.currentTarget.classList.add("active_link");
+            document.getElementById(tabname).classList.add("active_tab");
+        }
+    </script>
+</body>
+</html>
